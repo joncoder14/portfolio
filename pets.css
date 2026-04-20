@@ -1,0 +1,59 @@
+/* active flex and give a space around to the itmes and center in vertical sense*/
+
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15rem;
+}
+
+/* active grid and define the columns and give a space with gap */
+
+section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* use media for get the pictures section into 2 colums */
+
+@media (max-width:768px) {
+    section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+/* active flex for all article and change the direcrion from column define widht and height give a border and a background color  */
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 1rem;
+    background-color: beige;
+   
+}
+
+/* define a widht an height to all the images */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    
+}
+
+/* give a background color delete the down line center the text and give a widht   */
+
+a {
+    background-color: antiquewhite;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 1rem;
+    width: 3rem;
+}

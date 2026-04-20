@@ -1,0 +1,56 @@
+:root {--main-color: rgb(248, 253, 218);}
+
+
+body {background-color: var(--main-color);}
+
+/* i use display flex for active flex and then i use property to position the content with space around in horizontal sense 
+   then en vertical sense i use align items for center the content */
+
+header nav {display: flex;justify-content: space-around;align-items: center;background-color: rgb(247, 247, 203);}
+
+@media(max-width:768px) {header nav {flex-direction: column;}}
+
+
+h3{text-align: center;background-color: burlywood;color: black;}
+
+
+div{margin-left: 1rem;margin-top: 1rem;}
+
+/* give the links interactions when hover it clik it and when they are already visited */
+
+a:hover{color: purple;}
+
+a:visited{color: black;}
+
+a:active {color: green;}
+
+/* active grid and define the columns */
+
+section{display: grid;grid-template-columns: repeat(3,1fr);}
+
+@media(max-width:768px) {section{grid-template-columns: 1fr;}}
+
+
+div{border: 1px solid black;border-radius: 1rem;}
+
+
+.first {font-family: Arial, Helvetica, sans-serif;text-align: center;background-color: beige;}
+
+
+.first p{padding-top: 1rem;}
+
+/* active grid difine the rows and center the items  */
+
+.second{display: grid;grid-template-rows: 1fr 7fr;text-align: center;background-color: beige;align-items: center;}
+
+/* active grid and define the colums and delete the · of the list */
+
+.second ul{display: grid;grid-template-columns: repeat(4, 1fr);font-family: Arial, Helvetica, sans-serif;list-style: none;}
+
+@media(max-width:768px) {.second ul {grid-template-columns: 1fr;}}
+
+@media(min-width:768px) and (max-width:1023px) {.second ul {grid-template-columns: 1fr 1fr;}}
+
+/* give text style and background color */
+
+.third{font-family: Arial, Helvetica, sans-serif;text-align: center;background-color: beige;}

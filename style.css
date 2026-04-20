@@ -1,0 +1,185 @@
+/* define a global variable used in the body */
+
+:root {
+    --main-color: rgb(248, 253, 218);
+     
+}
+
+
+
+
+/* use the global variable */
+
+body {
+    background-color: var(--main-color);
+}
+
+/* i use display flex for active flex and then i use property to position the content with space around in horizontal sense 
+   then en vertical sense i use align items for center the content */
+
+
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(247, 247, 203);
+}
+
+/* use media for small screens like celphones to get flex row into column */
+
+@media(max-width:768px) {
+    header nav {
+        flex-direction: column;
+    }
+}
+
+
+
+/* define color and backgroun color of all h3 and center the text */
+
+h3{
+    text-align: center;
+    background-color: burlywood;
+    color: black;
+}
+
+/* giv spaces to all divs, outside with margin and inside with padding */
+
+section div {
+    margin-left: 1rem;
+    margin-top: 1rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+    
+}
+
+/* give the links interactions when hover it clik it and when they are already visited */
+
+a:hover{
+    color: purple;
+}
+
+a:visited{
+    color: black;
+}
+
+a:active {
+    color: green;
+}
+
+/* active grid and define the columns */
+
+section{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+/* use media for celphones or small screens to get 3 column into 1 column   */
+
+@media(max-width:768px) {
+    section{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+/* center the text and background color also give a letter style in the div with the class first */
+
+.first {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: beige;
+}
+
+/* space inside to de  paragraph in the div with the class first*/
+
+.first p{
+    padding-top: 1rem;
+}
+
+/* active grid difine the rows and center the items  */
+
+.second{
+    display: grid;
+    grid-template-rows: 1fr 7fr;
+    text-align: center;
+    background-color: beige;
+    align-items: center;
+    
+}
+
+/* active grid and define the colums and delete the · of the list */
+
+.second ul{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    
+    
+}
+
+/* use media for celphone tu get the list that hava 4 columns into 1 column */
+
+@media(max-width:768px) {
+    .second ul {
+        grid-template-columns: 1fr;
+
+    }
+}
+
+/* use media for tablets tu get the list that hava 4 columns into 2 column */
+
+@media(min-width:768px) and (max-width:1023px) {
+    .second ul {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* give text style and background color */
+
+.third{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: beige;
+}
+
+/* hide contianer */
+
+#container {
+    display: none;
+ 
+}
+
+/* give some styles to div called text */
+
+.text {
+    max-width: 10rem;
+    border: thin solid black;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    padding: 1rem;
+}
+
+/* give some styles to the other div  */
+
+.div2{
+    border: thin solid black;
+    border-radius: 1rem;
+    width: maxmin(3rem, auto);
+    height: auto;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* hide the message */
+
+#w_msg {
+    display: none;
+    font-size: 4rem;
+}
+
